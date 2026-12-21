@@ -6,10 +6,10 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     :root {
-      --primary: #1a73e8;
-      --primary-dark: #1557b0;
-      --primary-soft: #eef4ff;
-      --primary-border: #d2e3fc;
+      --primary: #087653;
+      --primary-dark: #075B46;
+      --primary-soft: #E8F4EE;
+      --primary-border: #B9DCCB;
       --success: #0f9d58;
       --success-dark: #0b8043;
       --success-soft: #edf7f1;
@@ -51,10 +51,11 @@
       width: 100%;
     }
 
-    /* HEADER BAR BIRU + LENCANA VERSI */
+    /* IDENTITI e-RPH PASTI MALAYSIA - HIJAU & EMAS */
     .header {
       flex-shrink: 0;
-      background: var(--primary);
+      background: linear-gradient(110deg, #064E3B 0%, #087653 72%, #0B8A65 100%);
+      border-bottom: 3px solid #D9B65D;
       color: #ffffff;
       padding: 10px 12px;
       display: flex;
@@ -108,11 +109,12 @@
       transition: color 0.15s, background 0.15s;
     }
 
-    .tab-link i { font-size: 12.5px; }
-    .tab-link:hover { color: var(--primary); background: #f8fafc; }
+    .tab-link i { font-size: 13px; }
+    .tab-link.active i { color: #087653; }
+    .tab-link:hover { color: var(--primary); background: #F5F8F5; }
     .tab-link.active {
       color: var(--primary);
-      border-bottom-color: var(--primary);
+      border-bottom-color: #D9B65D;
       background: var(--primary-soft);
     }
 
@@ -162,7 +164,7 @@
     .content::-webkit-scrollbar,
     .scroll-box::-webkit-scrollbar { width: 4px; }
     .content::-webkit-scrollbar-thumb,
-    .scroll-box::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 99px; }
+    .scroll-box::-webkit-scrollbar-thumb { background: #C7D8CE; border-radius: 99px; }
 
     .tab-pane { display: none; animation: fadeIn 0.15s ease; }
     .tab-pane.active { display: block; }
@@ -301,7 +303,7 @@
       gap: 6px;
       cursor: pointer;
     }
-    .rph-item:hover { background: #e2e8f0; }
+    .rph-item:hover { background: #E4EEE8; }
     .rph-item input[type="checkbox"] {
       margin: 0;
       accent-color: var(--primary);
@@ -315,7 +317,7 @@
       display: block;
       font-size: 10px;
       font-weight: 700;
-      color: #475569;
+      color: #466256;
       margin-bottom: 3px;
     }
 
@@ -332,9 +334,9 @@
     }
     .form-control:focus, textarea:focus {
       border-color: var(--primary);
-      box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.14);
+      box-shadow: 0 0 0 2px rgba(8, 118, 83, 0.14);
     }
-    .form-control:disabled { background: #f1f5f9; color: #94a3b8; cursor: not-allowed; }
+    .form-control:disabled { background: #EEF3EF; color: #94a3b8; cursor: not-allowed; }
     textarea { resize: vertical; min-height: 44px; }
 
     /* RADIO OBJEKTIF SEBARIS */
@@ -349,7 +351,7 @@
       border-radius: 5px;
       cursor: pointer;
       background: #fff;
-      color: #475569;
+      color: #466256;
       font-weight: 700;
       transition: all 0.15s;
     }
@@ -370,12 +372,12 @@
       border-radius: 6px;
       margin-bottom: 6px;
     }
-    .switch-label { font-size: 10px; font-weight: 600; color: #475569; cursor: pointer; display: flex; align-items: center; gap: 5px; }
+    .switch-label { font-size: 10px; font-weight: 600; color: #466256; cursor: pointer; display: flex; align-items: center; gap: 5px; }
     .switch { position: relative; display: inline-block; width: 30px; height: 16px; flex-shrink: 0; }
     .switch input { opacity: 0; width: 0; height: 0; }
     .slider {
       position: absolute; cursor: pointer; inset: 0;
-      background: #cbd5e1; transition: 0.2s; border-radius: 99px;
+      background: #C7D8CE; transition: 0.2s; border-radius: 99px;
     }
     .slider:before {
       position: absolute; content: ""; height: 12px; width: 12px;
@@ -425,7 +427,7 @@
     .btn-admin:hover:not(:disabled) { background: var(--admin-dark); }
 
     .btn-soft-blue { background: var(--primary-soft); color: var(--primary); border-color: var(--primary-border); }
-    .btn-soft-blue:hover:not(:disabled) { background: #dbeafe; }
+    .btn-soft-blue:hover:not(:disabled) { background: #D5EBDD; }
 
     .btn-soft-red { background: var(--danger-soft); color: var(--danger); border-color: var(--danger-border); }
     .btn-soft-red:hover:not(:disabled) { background: #fad2cf; }
@@ -436,8 +438,8 @@
     .btn-soft-amber { background: var(--warning-soft); color: #b45309; border-color: var(--warning-border); }
     .btn-soft-amber:hover:not(:disabled) { background: #fdebc4; }
 
-    .btn-soft-gray { background: #f1f5f9; color: #334155; border-color: #cbd5e1; }
-    .btn-soft-gray:hover:not(:disabled) { background: #e2e8f0; }
+    .btn-soft-gray { background: #EEF3EF; color: #334155; border-color: #C7D8CE; }
+    .btn-soft-gray:hover:not(:disabled) { background: #E4EEE8; }
 
     /* PANEL BOLEH LIPAT */
     .collapsible-panel {
@@ -530,8 +532,8 @@
       padding: 6px 5px;
       border-radius: 6px;
       border: 1px solid #cbd5e1;
-      background: #f8fafc;
-      color: #475569;
+      background: #F5F8F5;
+      color: #466256;
       font-size: 10px;
       font-weight: 700;
       cursor: pointer;
@@ -568,7 +570,7 @@
       text-overflow: ellipsis;
       white-space: nowrap;
       font-weight: 600;
-      color: #475569;
+      color: #466256;
     }
 
     .pct-pill {
@@ -583,7 +585,7 @@
     .progress-track {
       width: 100%;
       height: 4px;
-      background: #e2e8f0;
+      background: #E4EEE8;
       border-radius: 99px;
       overflow: hidden;
       margin-bottom: 6px;
@@ -720,7 +722,7 @@
     }
     .pill-done { background: #dcfce7; color: #166534; }
     .pill-pending { background: #fef3c7; color: #92400e; }
-    .pill-neutral { background: #f1f5f9; color: #475569; }
+    .pill-neutral { background: #EEF3EF; color: #466256; }
 
     .status-box {
       margin-top: 6px;
@@ -859,17 +861,17 @@
     .toast.success { background: #065f46; }
     .toast.error { background: #991b1b; }
     .toast.warning { background: #92400e; }
-    .toast.info { background: #1e3a8a; }
+    .toast.info { background: #075B46; }
   </style>
 </head>
 <body>
 
 <div class="app-shell">
-  <!-- HEADER BAR BIRU + LENCANA VERSI -->
+  <!-- HEADER e-RPH PASTI MALAYSIA -->
   <div class="header">
     <div class="header-left">
-      <i class="fas fa-book-open"></i>
-      <span>Penjana AI e-RPH</span>
+      <i class="fas fa-book-open-reader"></i>
+      <span>e-RPH PASTI MALAYSIA</span>
     </div>
     <span id="headerVerBadge" class="ver-pill">v...</span>
   </div>
@@ -877,19 +879,19 @@
   <!-- SUSUNAN TAB: AI | Hantar eRPH | Alatan | Cetak -->
   <div class="tabs">
     <button class="tab-link active" onclick="openTab(event, 'tab-ai')">
-      <i class="fas fa-wand-magic-sparkles"></i>
+      <i class="fas fa-brain"></i>
       <span>AI</span>
     </button>
     <button class="tab-link" onclick="openTab(event, 'tab-info')">
-      <i class="fas fa-paper-plane"></i>
+      <i class="fas fa-cloud-arrow-up"></i>
       <span>Hantar eRPH</span>
     </button>
     <button class="tab-link" onclick="openTab(event, 'tab-tools')">
-      <i class="fas fa-sliders"></i>
+      <i class="fas fa-toolbox"></i>
       <span>Alatan</span>
     </button>
     <button class="tab-link" onclick="openTab(event, 'tab-cetak')">
-      <i class="fas fa-file-pdf"></i>
+      <i class="fas fa-print"></i>
       <span>Cetak</span>
     </button>
   </div>
