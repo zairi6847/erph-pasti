@@ -3,7 +3,7 @@
  * TERAS SKRIP e-RPH (GABUNGAN AI e-RPH + GOOGLE CLASSROOM)
  * =================================================================
  */
-var MASTER_TEMPLATE_ID = "1n9Xnj-_24_xEKBriuK9Cmx-XaZ86-Rq1B9xqRa1sTp4";
+var MASTER_TEMPLATE_ID = "1QnlntO4cajFDb8UUkyYxmMOvRKoZWumHs26HIrt5kPA";
 
 function getCurrentSheetUrl() {
   return SpreadsheetApp.getActiveSpreadsheet().getUrl();
